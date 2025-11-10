@@ -1,0 +1,1 @@
+This is an underwater object detection model developed based on yolov8.

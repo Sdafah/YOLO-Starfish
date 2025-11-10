@@ -1,0 +1,39 @@
+# Ultralytics YOLO 🚀, AGPL-3.0 license
+# COCO 2017 dataset https://cocodataset.org by Microsoft
+# Documentation: https://docs.ultralytics.com/datasets/detect/coco/
+# Example usage: yolo train data=coco.yaml
+# parent
+# ├── ultralytics
+# └── datasets
+#     └── coco  ← downloads here (20.1 GB)
+
+# Train/val/test sets as 1) dir: path/to/imgs, 2) file: path/to/imgs.txt, or 3) list: [path/to/imgs1, path/to/imgs2, ..]
+path: D:\Projects\PostgraduateProject\智慧鱼道\算法\YOLOv8_Origin\_Custom\datasets\FOURCARPS_Datasets\step1 # dataset root dir
+train: images/train # train images (relative to 'path') 118287 images
+val: images/val # val images (relative to 'path') 5000 images
+test: # 20288 of 40670 images, submit to https://competitions.codalab.org/competitions/20794
+
+# Classes
+names:
+  0: Grass carp
+  1: Black carp
+  2: Silver carp
+  3: Bighead carp
+  4: Common carp
+  5: Goldfish
+  6: Tilapia
+  7: Parabramis pekinensis
+  8: Silver xenocypris
+  9: Hemiculter
+  10: Channa argus
+  11: Amur catfish
+  12: UNKNOWN FISH
+  13: Squaliobarbus curriculus
+  14: Mud carp
+  15: Culter
+  16: Banded catfish
+  17: Amur False Gudgeon
+  18: Rhodeinae
+
+# Download script/URL (optional)
+download:

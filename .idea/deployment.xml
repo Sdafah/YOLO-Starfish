@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PublishConfigData" serverName="117 NAT" remoteFilesAllowedToDisappearOnAutoupload="false">
+    <serverData>
+      <paths name="117">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/Projects/Smart_Fish_Path/Algorithm/YOLOv8_zyd1_mix" local="$PROJECT_DIR$" web="/" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="117 NAT">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/Projects/Smart_Fish_Path/Algorithm/YOLOv8_zyd1_mix" local="$PROJECT_DIR$" web="/" />
+          </mappings>
+        </serverdata>
+      </paths>
+    </serverData>
+  </component>
+</project>
