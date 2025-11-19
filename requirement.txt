@@ -10,7 +10,7 @@ fonttools==4.53.0
 fsspec==2024.5.0
 huggingface-hub==0.23.2
 idna==3.7
-importlib_resources==6.4.0
+importlib_resources==6.5.2
 iniconfig==2.0.0
 intel-openmp==2021.4.0
 Jinja2==3.1.4
